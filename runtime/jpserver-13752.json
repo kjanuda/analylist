@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 13752,
+  "port": 8890,
+  "root_dir": "D:\\New folder (23)\\analylist",
+  "secure": false,
+  "sock": "",
+  "token": "e5d8d8e8571651d14c40ca6060fb6b1e3611d679e0ce6cdf",
+  "url": "http://localhost:8890/",
+  "version": "2.17.0"
+}

@@ -1,0 +1,13 @@
+{
+  "shell_port": 58395,
+  "iopub_port": 58396,
+  "stdin_port": 58397,
+  "control_port": 58399,
+  "hb_port": 58398,
+  "ip": "127.0.0.1",
+  "key": "c5eca529-33b8703fcfc0aa4360071863",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "D:\\New folder (23)\\analylist\\notebooks\\Untitled1.ipynb"
+}
