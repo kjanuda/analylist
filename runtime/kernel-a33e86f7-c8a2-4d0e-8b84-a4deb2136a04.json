@@ -1,0 +1,13 @@
+{
+  "shell_port": 53679,
+  "iopub_port": 53680,
+  "stdin_port": 53681,
+  "control_port": 53683,
+  "hb_port": 53682,
+  "ip": "127.0.0.1",
+  "key": "e12c7de5-c68b94c27b408cbdba687470",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "D:\\New folder (23)\\analylist\\notebooks\\03.prediction_pipeline.ipynb"
+}
